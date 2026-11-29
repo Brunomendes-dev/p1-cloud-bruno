@@ -1,0 +1,12 @@
+===== EXECUÇÃO 1: Passo 6 ATIVO (ServidorOfflineException estoura de propósito) =====
+Cliente registrado e servidor provisionado.
+Exception in thread "main" ServidorOfflineException: Erro: Não é possível alocar containers em um servidor desligado.
+	at Servidor.alocarContainer(Servidor.java:37)
+	at MainCloud.main(MainCloud.java:28)
+
+===== EXECUÇÃO 2: Passo 6 COMENTADO (programa segue até o fim) =====
+Cliente registrado e servidor provisionado.
+Servidor ligado.
+Container C-01 alocado. RAM em uso: 10.0 GB
+Falha Crítica: Memória RAM insuficiente no servidor 192.168.0.1.
+Fatura ativa: R$ 5,50
